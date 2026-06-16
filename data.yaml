@@ -1,0 +1,12 @@
+path: /Volumes/BERKAY64GB/berkeycmdMACOS/dataset
+train: train/images
+val: val/images
+
+nc: 3
+names:
+  0: araba
+  1: insan
+  2: motorsiklet
+
+
+  
